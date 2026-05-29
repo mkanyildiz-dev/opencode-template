@@ -1,0 +1,15 @@
+# opencode project config (per-machine, contains Jira credentials)
+.opencode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
