@@ -18,7 +18,7 @@ Boilerplate to quickly scaffold a new project with opencode swarm + Jira integra
 
 ```bash
 # 1. Start a new project
-mkdir my-new-project && cd my-new-project
+mkdir my-project && cd my-project
 git init
 
 # 2. Copy this template
