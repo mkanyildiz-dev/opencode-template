@@ -1,5 +1,5 @@
-# opencode project config (per-machine, contains Jira credentials)
-.opencode/
+# opencode project config (per-machine credentials — fill in placeholders)
+.opencode/node_modules/
 
 # Logs
 *.log

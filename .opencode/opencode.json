@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "jira": {
+      "type": "local",
+      "enabled": true,
+      "command": ["cmd", "/c", "npx", "-y", "@carmeloricarte/jira-mcp-server"],
+      "environment": {
+        "JIRA_HOST": "YOUR_PROJECT.atlassian.net",
+        "JIRA_EMAIL": "your-email@example.com",
+        "JIRA_API_TOKEN": "{env:JIRA_API_TOKEN}"
+      }
+    }
+  }
+}
